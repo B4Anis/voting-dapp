@@ -1,0 +1,23 @@
+{
+  "name": "decentralized-voting-system",
+  "version": "1.0.0",
+  "description": "Educational blockchain voting system demonstrating fundamental concepts",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "dev": "cd frontend && npm run dev"
+  },
+  "keywords": ["blockchain", "ethereum", "solidity", "voting", "smart-contract"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0"
+  }
+}
