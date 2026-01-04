@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { ethers } from 'ethers';
+import Link from 'next/link';
 
 // Import contract ABI and address (will be generated after deployment)
 let contractAddress = process.env.NEXT_PUBLIC_CONTRACT_ADDRESS || '';
@@ -238,6 +239,16 @@ export default function Home() {
     <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50">
       <div className="max-w-4xl mx-auto px-4 py-8">
         
+        {/* Admin Link */}
+        <div className="mb-4 text-right">
+          <Link 
+            href="/admin" 
+            className="inline-flex items-center px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors"
+          >
+            🔐 Admin Dashboard
+          </Link>
+        </div>
+
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-5xl font-bold text-gray-800 mb-4">
